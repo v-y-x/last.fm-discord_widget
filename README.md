@@ -34,6 +34,9 @@ After creating your app, you will need to get 3 different keys.
 
 ### Do not share your token or client secret with anyone. They are kept hidden for a reason.
 
+## Enabling the Social SDK
+To be able to authenticate your app with your account with the required scopes, you must first go to the "Social SDK" page, under "Games", and fill in the required information. You can type in whatever, Discord does not care ( as of yet ) and you don't have to fill in all the fields.
+![A screenshot of the Social SDK page.](src/main/image-12.png)
 ## Authenticating your app with your account
 Now we can move on to setting up an OAuth2 link to authorize the app with your account. 
 
@@ -58,7 +61,7 @@ It will output many different tokens, which you can simply ignore for now. The i
 ## Setting up the widget
 Now we move onto setting up displaying the data on the widget. Again, the widget feature is still **experimental**, so it is currently hidden in the developer portal. You can activate it by running a script in the DevTools console. I won't be providing it here, as you can find it on plenty of other sites.
 
-After activating it, you'll be met with this screen. On the right-hand side, you can choose the design you want. After selecting one, it will then reveal a "Content" tab. 
+After activating it, you'll be met with this screen. On the left-hand side, you can choose the design you want. After selecting one, it will then reveal a "Content" tab. 
 ![A screenshot of the experimental Widgets page on the Discord Developer Portal](src/main/image-8.png)
 
 This is where you will fill in all the data fields with each `name` identifier from the script.
@@ -67,7 +70,7 @@ Under the `push_widget_data` function, the names I put are:
 
 ![A snippet of the Content editor, with text saying "name identifier goes in data field"](src/main/image-9.png)
 
-I arranged it so the image is `cover`, title is `now_playing`, subtitle 1 is `artist`, subtitle 2 is `album` on the top half. On the bottom half, I chose the stats grid, which has 6 different fields, with #1 being `scrobbles`, #2 `artist_scrobbles`, #3 `album_scrobbles`, #4 `weekly_scrobbles`, #5 `top_album` & #6 `top_artist`. Again, you can modify these in anyway you want, as long as the name and data field match.
+For example, I made my own arrangement like this : the image is `cover`, title is `now_playing`, subtitle 1 is `artist` & subtitle 2 is `album` on the top half. On the bottom half, I chose the stats grid, which has 6 different fields, with #1 being `scrobbles`, #2 `artist_scrobbles`, #3 `album_scrobbles`, #4 `weekly_scrobbles`, #5 `top_album` & #6 `top_artist`. Again, you can modify these in anyway you want, as long as the name and data field match.
 
 If the validation on the bottom of the page is still asking for missing data, I usually copied it from an already filled in data field ( click on the eye dropper on the top right when you select a field ).
 
