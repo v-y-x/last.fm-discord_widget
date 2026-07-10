@@ -51,9 +51,9 @@ After authorizing, copy the code that appears after `?code=` ( be aware this cod
 
 Open `exchange.py` in any text editor, and paste this snippet
 ```python
-    CLIENT_SECRET = ''
-    CLIENT_ID = ''
-    CODE = ''
+CLIENT_SECRET = ''
+CLIENT_ID = ''
+CODE = ''
 ```
 with the variables being filled in respectively. Then run the script in any terminal (cmd, powershell, VSC, etc.).
 
@@ -80,11 +80,11 @@ After filling everything in, save your changes and publish the widget ( top righ
 At last, we can now set up the connection between your last.fm account and your discord app.<br>
 Open `fm.py` and paste this near the top of the script
 ``` python
-    BOT_TOKEN = ''
-    FM_API = ''
-    USERNAME = ''
-    APP_ID = ''
-    USER_ID = ''
+BOT_TOKEN = ''
+FM_API = ''
+USERNAME = ''
+APP_ID = ''
+USER_ID = ''
 ```
 with all the variables filled in respectively :
 - `BOT_TOKEN` is the token you obtained from the Developer Portal
