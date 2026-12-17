@@ -8,8 +8,10 @@ The way the script works is that it grabs the latest data from your last.fm acco
 # Setting up
 ## Disclaimer
 ‼️ Before starting, note that this feature is still **experimental**, and no official documentation is available about it. Everything you see here is knowledge I've researched myself from various communities. Things can and probably will change in the future, and may even stop working in the future, with or without notice. ‼️
-
 ⚠️ This guide also assumes you know the basics of Python, installing the required libraries for it, which are Requests and discord.py, and also knowledge about the Discord Developer Portal. ⚠️  
+## Update - 17/12 
+Discord had announced a while ago that they'll be ending development of custom widgets. For me personally, custom widgets have still been working so it's unsure when they'll stop working completely.
+Last.fm now requires pro to access API keys. Either pay for the subscription yourself, or borrow a key from a friend with pro.
 ## Download the required scripts
 Install the exchange.py script ( a script that enables authentication between an app and someone's account ) and fm.py ( the main script that'll update your last.fm widget ) at the top of this GitHub repo. You can clone it, install it in a zip or simply install the scripts alone. Open them in any text editor and we'll come back to them later.
 ## Getting the required keys
